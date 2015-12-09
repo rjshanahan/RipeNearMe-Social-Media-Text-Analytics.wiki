@@ -6,7 +6,12 @@ This wiki describes the analyses undertaken in analysing <a href="http://www.rip
 1. scrape data from social media sites: the datasources used are displayed in Appendix 1. The data were from 2015 generally up to November 2015
 2. pre-process data: this included cleaning data removing punctuation and other items irrelevant to the analyses
 3. feature selection: 
+4. sentiment analysis:
+5. visualisations:
+6. predictive modelling:
 
+### Predictive Modelling
+A series of predictive models were developed
 
 
 ---
@@ -26,7 +31,7 @@ This wiki describes the analyses undertaken in analysing <a href="http://www.rip
   
 #### 2. Final Dataset Attributes
 |Attribute										| Description     |Source|
-|:---------------------------------------------------|:-------|
+|:---------------------------------------------------|:-------|:-------|
 |```blog_text```     |text field containing the post content from facebook, twitter and RipeNearMe| webscraper |      
 |```header```         |description of the post, often the title|  webscraper |           
 |```url```            |url of the individual post|   webscraper |  
