@@ -11,7 +11,7 @@ This wiki describes the analyses undertaken in analysing <a href="http://www.rip
 6. predictive modelling:
 
 ### Predictive Modelling
-A series of predictive models were developed
+A series of predictive models were developed using
 
 
 ---
