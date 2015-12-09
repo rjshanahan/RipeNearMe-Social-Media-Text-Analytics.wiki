@@ -25,4 +25,22 @@ This wiki describes the analyses undertaken in analysing <a href="http://www.rip
 |https://m.facebook.com/groups/dig.your.way.to.a.better.world/				| Facebook	|
   
 #### 2. Final Dataset Attributes
-
+|Attribute										| Description     |Source|
+|:---------------------------------------------------|:-------|
+|```blog_text```     |text field containing the post content from facebook, twitter and RipeNearMe| webscraper |      
+|```header```         |description of the post, often the title|  webscraper |           
+|```url```            |url of the individual post|   webscraper |  
+|```user```               |userid for the post's author|   webscraper |         
+|```date```    |string containing the post date|   webscraper |  
+|```popularity```         |string containing the popularity metrics (likes, retweets, shares, favorites)|   webscraper |  
+|```like_fave```       |integer representing the number of likes and favorites for a post|   feature selection |            
+|```share_rtwt```      |integer representing the number of shares and retweets for a post|   feature selection |            
+|```id```      |unique identification value allocated|    feature selection |   
+|```like_fav_group```      |categorical value for the post's likes/favorites eg, high, medium, low or none |    feature selection |   
+|```shr_rtwt_group```      |categorical value for the post's shares/retweets eg, high, medium, low or none|    feature selection |   
+|```source```             |the post's source either facebook, twitter or twitter_ripenearme|    feature selection |          
+|```hashtag```            |extracted hashtags from the post where applicable|    feature selection |      
+|```polarity```    |an indicator as to whether the post's overall sentiment was positive, negative or neutral|  sentiment analysis API |
+|```polarity_confidence```    |the probability of the sentiment allocated|  sentiment analysis API | 
+|```subjectivity```    |an indicator as to whether the post's overall sentiment was objective or subjective|   sentiment analysis API |
+|```subjectivity_confidence```    |the probability of the subjectivity allocated|   sentiment analysis API |
