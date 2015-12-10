@@ -1,21 +1,27 @@
 ## Welcome to the RipeNearMe Social Media Text Analytics wiki!
 
-This wiki describes the analyses undertaken in analysing <a href="http://www.ripenear.me/" target="_blank">Ripe Near Me</a> and related social media data.
+This wiki describes the analyses undertaken in analysing <a href="http://www.ripenear.me/" target="_blank">Ripe Near Me</a> and related social media data. This is intended as a basic demonstration of how text mining, machine learning and sentiment analysis techniques can be used to turn text-based data into actionable insights.
+
+The final dataset consisted of the following:
+- a total of `n = 13,401` observations
+- 17 different attributes
+- data sourced from Facebook (`n = 5,470`), Twitter (`n = 7,233`) and Twitter @RipeNearMe (`n = 698`)
 
 ### Approach
 1. scrape data from social media sites: the datasources used are displayed in Appendix 1. The data were from 2015 generally up to November 2015
 2. pre-process data: this included cleaning data removing punctuation and other items irrelevant to the analyses
-3. feature selection: 
-4. sentiment analysis:
-5. visualisations:
-6. Text analytics
-7. predictive modelling:
+3. feature selection & engineering: some of the attributes obtained through web scraping were used to create new attributes. For example, the distribution of values for the `like_fave` attribute were analysed and three categories created, namely `high`, `medium`, `low` or `none` depending on the number of `likes` or `favorites` a post received
+4. sentiment analysis: blog/post text was analysed using the Aylien Python API to determine the `polarity` and `subjectivity`. This uses natural language processing (NLP) algorithms to distil the prevailing sentiment of the blog/post
+5. visualisations: throughout the preprocessing and inspection process the dataset was visualised to improve understanding of its underlying 'shapes'. A few of these visualisations and attributes have been turned into an <a href="https://rjshanahan.shinyapps.io/shiny_ripenearme01" target="_blank">interactive app available here</a>
+6. Text analytics: using SAS Enterprise Miner the dataset was imported and text mining undertaken to further extract insights
+7. predictive modelling: again using SAS Enterprise Miner several predictive models were trained and validated. The overall aim was to determine if a post's popularity can be predicted by its text-based attributes alone.
 
 
-### text analytics
-- parsing: tokenisation of text characters. Allows identification of terms and documents matrix
-- filter: stop words, stemming
-- topic: identify topics. In total 15 topics were identified and the numbers or terms within each were determined. Theses topics would later become variables
+### Text Mining
+SAS Enterprise Miner allows for raw text to be analysed to identify patterns, groupings and other insights. The following points summarise the text mining activities undertaken:
+- parsing: this step performs tokenisation of text characters. This turns text elements into identifiable components in the dataset, laying the foundation for further analyses
+- filter: this step performs critical tasks such as removing 'stop words', which are those words, or 'terms' of little value. For example, 'and', 'or' etc. It also allows for 'stemming', which groups words of similar meaning, for example 'like' and 'liked'.
+- topic: this step is particularly useful as it allows topics occurring in the posts to be extracted. Each topic may multiple word, with different topics often containing the same word. Refer to Appendix 3 for the topics, their word count and the frequency in which they appeared in the dataset. In total 15 topics were identified and the numbers or terms within each were determined. Theses topics would later become variables
 - cluster: mutually exclusive groupings of words based on their meaning. The measure of each document with respect to these clusters also became a new variable
 
 ### Predictive Modelling
