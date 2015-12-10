@@ -22,11 +22,10 @@ This wiki describes the analyses undertaken in analysing <a href="http://www.rip
 A series of predictive models were developed using
 - dataset partition: 80% for training
 - model types
--- decision tree cross validated
--- neural networks with various activation functions
--- logistic regression
--- gradient boosting
--- ensemble
+  - decision tree (cross validated & gradient boosting)
+  - neural networks with various activation functions (multi-layer perceptron & radial basis function)
+  - logistic & probit regression
+  - ensemble
 - selected model and performance 
 
 ### practical applications
@@ -71,3 +70,32 @@ Simplistic demonstration of how social media text data can be used
 |```polarity_confidence```    |the probability of the sentiment allocated|  sentiment analysis API | 
 |```subjectivity```    |an indicator as to whether the post's overall sentiment was objective or subjective|   sentiment analysis API |
 |```subjectivity_confidence```    |the probability of the subjectivity allocated|   sentiment analysis API |
+  
+####3. Text Mining Topics & Descriptive Terms
+|	Topic ID	|	Topic	|	Terms	|	Docs	|
+|:---------------------------------------------------|:-------|:-------|:-------|
+|	1	|	garden	|	1	|	1315	|
+|	2	|	pic twitter	|	1	|	2158	|
+|	3	|	pic	|	1	|	2266	|
+|	4	|	pic twitter,+pic,+twitter,+grow,+business	|	23	|	2214	|
+|	5	|	miracle farm,+micro,+innovative micro farm system,miracle,+innovative	|	16	|242	|
+|	6	|	+herb,+herb garden,+garden,+fresh,fantastic	|	34	|	593	|
+|	7	|	+know,+plant,+plant,+good,+im	|	96	|	1782	|
+|	8	|	+growyourown,+tomato,+harvest,+allotment,+homegrown	|	63	|	1964	|
+|	9	|	+food,+grow,+healthy,+eat,+plant	|	49	|	1307	|
+|	10	|	+retweet,groseeds,+plant,+robert,news	|	7	|	254	|
+|	11	|	+garden,diy,+urban,+grow,rt	|	27	|	956	|
+|	12	|	+vegetable,+want,youre,+live,apartment	|	34	|	923	|
+|	13	|	+fruit,+tree,+veg,+year,+tree	|	41	|	1061	|
+|	14	|	+garden,+growyourown,+veggie,+start,+love	|	60	|	1259	|
+|	15	|	+ripenearme,+food,+find,+homegrown,+local	|	67	|	1238	|
+
+####4. Text Mining Clusters & Descriptive Terms
+
+|	Cluster ID	|	Descriptive Terms	|	Frequency	|
+|:---------------------------------------------------|:-------|:-------|
+|	1	|	'fantastic collection'  +collection  +plant  fantastic  far  +today  +edible  +herb  +pot  +keep	|	475	|
+|	2	|	cannabis  +fruit  +good  +grow  +marijuana  +patch  +smoke  +veg  +weed  +year	|	1872	|
+|	3	|	buy  +day  +dont  +first  +im  +know  +look  +permaculture  +retweet  +seed	|	5138	|
+|	4	|	'pic twitter'  +allotment  +food  +fresh  +garden  +growyourown  +harvest  +herb  +homegrown  +organic	|	4439	|
+|	5	|	'miracle farm'  +'innovative micro farm system'  +'organic food'  +farm  +farming  +food  +innovative  +micro  +organic  +plant	|	1477	|
