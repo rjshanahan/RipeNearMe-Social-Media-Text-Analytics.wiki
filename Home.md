@@ -8,10 +8,32 @@ This wiki describes the analyses undertaken in analysing <a href="http://www.rip
 3. feature selection: 
 4. sentiment analysis:
 5. visualisations:
-6. predictive modelling:
+6. Text analytics
+7. predictive modelling:
+
+
+### text analytics
+- parsing: tokenisation of text characters. Allows identification of terms and documents matrix
+- filter: stop words, stemming
+- topic: identify topics. In total 15 topics were identified and the numbers or terms within each were determined. Theses topics would later become variables
+- cluster: mutually exclusive groupings of words based on their meaning. The measure of each document with respect to these clusters also became a new variable
 
 ### Predictive Modelling
 A series of predictive models were developed using
+- dataset partition: 80% for training
+- model types
+-- decision tree cross validated
+-- neural networks with various activation functions
+-- logistic regression
+-- gradient boosting
+-- ensemble
+- selected model and performance 
+
+### practical applications
+Simplistic demonstration of how social media text data can be used
+
+
+
 
 
 ---
