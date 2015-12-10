@@ -31,9 +31,9 @@ Predictive modelling was undertaken as a basic demonstration of how text-based a
   - neural networks with various activation functions (multi-layer perceptron & radial basis function)
   - logistic regression: this method looks at the linear relationship of each predictor and the target attribute, namely likes/favorites.
   - ensemble: this method combines the outputs of all prior models, using their individual prediction probabilities to construct a more robust model
-- selected model and performance: overall the `Neural Network with a Multi-Layer Perceptron` was the best performer. It was able to predict the popularity level of a post using its topic, sentiment and subjectivity with `62% accuracy`.
+- selected model and performance: overall the `Neural Network with a Multi-Layer Perceptron` was the best performer. It was able to predict the popularity level of a post using its topic, sentiment and subjectivity with 62% accuracy.
 
-### practical applications
+### Practical applications
 Simplistic demonstration of how social media text data can be used
 
 
