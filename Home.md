@@ -16,23 +16,22 @@ The final dataset consisted of the following:
 6. Text analytics: using SAS Enterprise Miner the dataset was imported and text mining undertaken to further extract insights
 7. predictive modelling: again using SAS Enterprise Miner several predictive models were trained and validated. The overall aim was to determine if a post's popularity can be predicted by its text-based attributes alone.
 
-
 ### Text Mining
 SAS Enterprise Miner allows for raw text to be analysed to identify patterns, groupings and other insights. The following points summarise the text mining activities undertaken:
 - parsing: this step performs tokenisation of text characters. This turns text elements into identifiable components in the dataset, laying the foundation for further analyses
 - filter: this step performs critical tasks such as removing 'stop words', which are those words, or 'terms' of little value. For example, 'and', 'or' etc. It also allows for 'stemming', which groups words of similar meaning, for example 'like' and 'liked'.
-- topic: this step is particularly useful as it allows topics occurring in the posts to be extracted. Each topic may multiple word, with different topics often containing the same word. Refer to Appendix 3 for the topics, their word count and the frequency in which they appeared in the dataset. In total 15 topics were identified and the numbers or terms within each were determined. Theses topics would later become variables
-- cluster: mutually exclusive groupings of words based on their meaning. The measure of each document with respect to these clusters also became a new variable
+- topic: this step is particularly useful as it allows topics occurring in the posts to be extracted. Each topic may multiple word, with different topics often containing the same word. Refer to Appendix 3 for the topics, their word count and the frequency in which they appeared in the dataset. In total 15 topics were identified and the numbers or terms within each were determined. Theses topics would later become attributes used in predictive modelling
+- clustering: this technique identifies the underlying 'shapes' in the dataset. It partitions the data into mutually exclusive groupings, or 'clusters' of words based on their meaning. Refer to Appendix 4 for a breakdown of these clusters, their descriptive terms and size.
 
 ### Predictive Modelling
-A series of predictive models were developed using
-- dataset partition: 80% for training
+Predictive modelling was undertaken as a basic demonstration of how text-based attributes can be used to predict the popularity of a post. The model assumed that a post's `likes` or `favorites` are synonymous and are a key indicator of popularity overall. With this assumption a series of predictive models were developed using SAS Enterprise Miner and their performance compared.
+- firstly the dataset was partition: 75% for training, 5% for validation and 20% for testing. By withholding parts of the dataset, the models can be recalibrated to ensure they 'learn' the data effectively. This makes for an extensible, robust model.
 - model types
   - decision tree (cross validated & gradient boosting)
   - neural networks with various activation functions (multi-layer perceptron & radial basis function)
-  - logistic & probit regression
-  - ensemble
-- selected model and performance 
+  - logistic regression: this method looks at the linear relationship of each predictor and the target attribute, namely likes/favorites.
+  - ensemble: this method combines the outputs of all prior models, using their individual prediction probabilities to construct a more robust model
+- selected model and performance: overall the `Neural Network with a Multi-Layer Perceptron` was the best performer. It was able to predict the popularity level of a post using its topic, sentiment and subjectivity with `62% accuracy`.
 
 ### practical applications
 Simplistic demonstration of how social media text data can be used
@@ -78,7 +77,7 @@ Simplistic demonstration of how social media text data can be used
 |```subjectivity_confidence```    |the probability of the subjectivity allocated|   sentiment analysis API |
   
 ####3. Text Mining Topics & Descriptive Terms
-|	Topic ID	|	Topic	|	Terms	|	Docs	|
+|	Topic ID	|	Topic	|	Words	|	Docs	|
 |:---------------------------------------------------|:-------|:-------|:-------|
 |	1	|	garden	|	1	|	1315	|
 |	2	|	pic twitter	|	1	|	2158	|
