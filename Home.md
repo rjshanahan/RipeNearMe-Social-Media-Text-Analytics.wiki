@@ -8,7 +8,8 @@ The final dataset consisted of the following:
 - data sourced from Facebook (`n = 5,470`), Twitter (`n = 7,233`) and Twitter @RipeNearMe (`n = 698`)
   
 What did we discover?
-- using _analysis of variance_ on average posts with _positive_ sentiment had higher _likes/faves_, followed by _negative_ sentiment and then _neutral_
+- the distribution of popularity is highly skewed. There are some highly popular posts and many posts with no popularity or very little. For example the median value for _likes/faves_ is 3; however, the most popular post received 620 likes (`anne ford, Facebook, 12/11/15`)
+- if we _normalise_ the popularity, using _analysis of variance_ on average posts with _positive_ sentiment had higher _likes/faves_, followed by _negative_ sentiment and then _neutral_
 - on average posts that were _subjective_ had slightly higher average _likes/faves_ than _objective_ posts
 - when looking at Twitter posts only, tweets with _neutral_ sentiment had the highest _likes/faves_, with _positive_ the lowest
 - for Facebook only posts, _positive_ then _negative_ sentiment produced the most _likes_, while _objective_ posts received more _likes_ than _subjective_
