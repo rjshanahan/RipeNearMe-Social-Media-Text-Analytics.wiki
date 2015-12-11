@@ -6,6 +6,10 @@ The final dataset consisted of the following:
 - a total of `n = 13,401` observations
 - 17 different attributes
 - data sourced from Facebook (`n = 5,470`), Twitter (`n = 7,233`) and Twitter @RipeNearMe (`n = 698`)
+- through _analysis of variance_ on average posts with _positive_ sentiment had higher average likes/faves, followed by _negative_ sentiment and then _neutral_
+- on average posts that were _subjective_ had slightly higher average likes/faves than _objective_ posts
+- when looking at Twitter posts only, tweets with _neutral_ sentiment had the highest like/fave, with _positive_ the lowest
+- for Facebook only posts, _positive_ then _negative_ sentiment produced the most likes, while _objective_ posts received more likes than _subjective_
 
 ### Approach
 1. scrape data from social media sites: the datasources used are displayed in Appendix 1. The data were from 2015 generally up to November 2015
@@ -31,14 +35,11 @@ Predictive modelling was undertaken as a basic demonstration of how text-based a
   - neural networks with various activation functions (multi-layer perceptron & radial basis function)
   - logistic regression: this method looks at the linear relationship of each predictor and the target attribute, namely likes/favorites.
   - ensemble: this method combines the outputs of all prior models, using their individual prediction probabilities to construct a more robust model
-- selected model and performance: overall the `Neural Network with a Multi-Layer Perceptron` was the best performer. It was able to predict the popularity level of a post using its topic, sentiment and subjectivity with 62% accuracy.
+- selected model and performance: overall the `Neural Network - Multi-Layer Perceptron` was the best performer. It was able to predict the popularity level of a post using its topic, sentiment and subjectivity with 62% accuracy.
 
-### Practical applications
-Simplistic demonstration of how social media text data can be used
-
-
-
-
+### Practical Applications
+Over and above simple descriptive statistics, through simple _analysis of variance_ we can say that being neutral on Twitter and positive in Facebook will lead to more likes. The predictive modelling goes a step further: it tells us that if you use words related to certain topics and tailor your sentiment and subjectivity you can reasonably reliably predict how popular your post will be.
+This is a simplistic demonstration of how text mining insights can be used to extract insights and engineer popular posts. The demonstration is _simplistic_ in that it disregards influential elements, most obviously how big and engaged your network is. By incorporating these and other attributes in predictive models, and continuing to 'train' them on new data, effective social media tools can be developed.
 
 ---
 ### Appendix
